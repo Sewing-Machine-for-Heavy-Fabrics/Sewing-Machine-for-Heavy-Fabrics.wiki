@@ -1,5 +1,7 @@
 **Best Sewing Machine for Heavy Fabrics**
 
+![image](https://user-images.githubusercontent.com/113347530/189638553-85632312-fe1f-444b-900b-fce6db515788.png)
+
 If you are like most people, then you probably have an all-consuming need to create a beautiful, seamless layer of fabric. The more intricate the design and the more layers there are, the more difficult it can be to keep everything organized and make sure that every single stitch is perfectly covered. On top of that, creating such a seamless fabric is no easy feat. Heavy fabrics require a lot of concentration and discipline to get just right.If you look close enough, you can almost feel the seams as you press them down. With that in mind, it’s not surprising that most Fabric Sorting Machines have heavy-duty editions. [Sewing machines](https://teamsewing.com/best-sewing-machine-for-heavy-fabrics/) come in all different sizes, so it’s impossible to go wrong with any of these recommendations! The best part is, you don’t even need to spend much money on your own machine! All you need is a few dollars from your paycheck (or less if you're lucky).
 
 
@@ -29,5 +31,7 @@ As you can see from the list above, there are a few different types of fabric so
 **Resources**:
 
 https://www.artnews.com/art-news/product-recommendations/best-heavy-duty-sewing-machines-1202696483/
+
 https://www.artnews.com/art-news/product-recommendations/best-heavy-duty-sewing-machines-1202696483/
+
 https://www.nytimes.com/wirecutter/reviews/best-sewing-machine/
